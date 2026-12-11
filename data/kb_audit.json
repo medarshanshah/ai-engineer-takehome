@@ -1,0 +1,252 @@
+{
+ "files": {
+  "01-about.md": {
+   "chars": 669,
+   "bytes": 669,
+   "script": "latin",
+   "numbers": 3
+  },
+  "02-locations.md": {
+   "chars": 734,
+   "bytes": 734,
+   "script": "latin",
+   "numbers": 6
+  },
+  "03-opening-hours.md": {
+   "chars": 525,
+   "bytes": 525,
+   "script": "latin",
+   "numbers": 11
+  },
+  "04-membership-pricing.md": {
+   "chars": 3155,
+   "bytes": 3155,
+   "script": "latin",
+   "numbers": 32
+  },
+  "05-mulya-suchi-ne.md": {
+   "chars": 1122,
+   "bytes": 2630,
+   "script": "devanagari",
+   "numbers": 26
+  },
+  "06-samaya-ne.md": {
+   "chars": 484,
+   "bytes": 1214,
+   "script": "devanagari",
+   "numbers": 8
+  },
+  "07-free-trial.md": {
+   "chars": 881,
+   "bytes": 881,
+   "script": "latin",
+   "numbers": 4
+  },
+  "08-nishulka-parikshan-ne.md": {
+   "chars": 487,
+   "bytes": 1283,
+   "script": "devanagari",
+   "numbers": 5
+  },
+  "09-group-classes.md": {
+   "chars": 790,
+   "bytes": 790,
+   "script": "latin",
+   "numbers": 5
+  },
+  "10-class-schedule.md": {
+   "chars": 649,
+   "bytes": 649,
+   "script": "latin",
+   "numbers": 11
+  },
+  "11-personal-training.md": {
+   "chars": 782,
+   "bytes": 782,
+   "script": "latin",
+   "numbers": 9
+  },
+  "12-vyaktigat-prashikshan-ne.md": {
+   "chars": 493,
+   "bytes": 1285,
+   "script": "devanagari",
+   "numbers": 9
+  },
+  "13-payment-methods.md": {
+   "chars": 712,
+   "bytes": 712,
+   "script": "latin",
+   "numbers": 1
+  },
+  "14-bhuktani-ne.md": {
+   "chars": 474,
+   "bytes": 1210,
+   "script": "devanagari",
+   "numbers": 1
+  },
+  "15-freeze-policy.md": {
+   "chars": 618,
+   "bytes": 618,
+   "script": "latin",
+   "numbers": 6
+  },
+  "16-cancellation-refund.md": {
+   "chars": 839,
+   "bytes": 839,
+   "script": "latin",
+   "numbers": 6
+  },
+  "17-rad-ra-firta-ne.md": {
+   "chars": 522,
+   "bytes": 1374,
+   "script": "devanagari",
+   "numbers": 6
+  },
+  "18-membership-transfer.md": {
+   "chars": 696,
+   "bytes": 696,
+   "script": "latin",
+   "numbers": 4
+  },
+  "19-amenities.md": {
+   "chars": 1017,
+   "bytes": 1017,
+   "script": "latin",
+   "numbers": 3
+  },
+  "20-parking.md": {
+   "chars": 611,
+   "bytes": 611,
+   "script": "latin",
+   "numbers": 3
+  },
+  "21-age-health-policy.md": {
+   "chars": 808,
+   "bytes": 808,
+   "script": "latin",
+   "numbers": 6
+  },
+  "22-women-only-hours.md": {
+   "chars": 682,
+   "bytes": 682,
+   "script": "latin",
+   "numbers": 5
+  },
+  "23-mahila-samaya-ne.md": {
+   "chars": 406,
+   "bytes": 1058,
+   "script": "devanagari",
+   "numbers": 5
+  },
+  "24-referral-corporate.md": {
+   "chars": 867,
+   "bytes": 867,
+   "script": "latin",
+   "numbers": 10
+  },
+  "25-contact.md": {
+   "chars": 606,
+   "bytes": 606,
+   "script": "latin",
+   "numbers": 7
+  }
+ },
+ "twins": [
+  {
+   "en": "03-opening-hours.md",
+   "ne": "06-samaya-ne.md",
+   "only_en": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "only_ne": [
+    9
+   ],
+   "note": "12h vs 24h times and Devanagari digits create harmless noise"
+  },
+  {
+   "en": "04-membership-pricing.md",
+   "ne": "05-mulya-suchi-ne.md",
+   "only_en": [
+    1,
+    1200,
+    1500,
+    2025,
+    2082,
+    5500
+   ],
+   "only_ne": [],
+   "note": "12h vs 24h times and Devanagari digits create harmless noise"
+  },
+  {
+   "en": "07-free-trial.md",
+   "ne": "08-nishulka-parikshan-ne.md",
+   "only_en": [],
+   "only_ne": [
+    4
+   ],
+   "note": "12h vs 24h times and Devanagari digits create harmless noise"
+  },
+  {
+   "en": "11-personal-training.md",
+   "ne": "12-vyaktigat-prashikshan-ne.md",
+   "only_en": [],
+   "only_ne": [],
+   "note": "12h vs 24h times and Devanagari digits create harmless noise"
+  },
+  {
+   "en": "13-payment-methods.md",
+   "ne": "14-bhuktani-ne.md",
+   "only_en": [],
+   "only_ne": [],
+   "note": "12h vs 24h times and Devanagari digits create harmless noise"
+  },
+  {
+   "en": "16-cancellation-refund.md",
+   "ne": "17-rad-ra-firta-ne.md",
+   "only_en": [],
+   "only_ne": [],
+   "note": "12h vs 24h times and Devanagari digits create harmless noise"
+  },
+  {
+   "en": "22-women-only-hours.md",
+   "ne": "23-mahila-samaya-ne.md",
+   "only_en": [
+    13,
+    14,
+    16
+   ],
+   "only_ne": [
+    1,
+    2,
+    4
+   ],
+   "note": "12h vs 24h times and Devanagari digits create harmless noise"
+  }
+ ],
+ "lints": [
+  {
+   "code": "K02",
+   "file": "04-membership-pricing.md",
+   "monthly": 500,
+   "stated_12_month": 5500,
+   "expected": 6000
+  }
+ ],
+ "years": [
+  {
+   "file": "01-about.md",
+   "line": "our first floor in Thamel in 2017 and now serve about 1900 active members across three"
+  },
+  {
+   "file": "02-locations.md",
+   "line": "Chitwan, Biratnagar or anywhere outside the valley, and none are planned for 2026."
+  },
+  {
+   "file": "04-membership-pricing.md",
+   "line": "unless a line says otherwise. Prices effective from 1 Shrawan 2082 (July 2025) and are"
+  }
+ ]
+}

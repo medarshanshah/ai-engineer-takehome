@@ -1,0 +1,65 @@
+[
+ {
+  "row": "c002",
+  "code": "L06",
+  "severity": "check",
+  "message": "number 9000 in reference is not in cited files ['04-membership-pricing.md']",
+  "evidence": "possible derivation 500+8500"
+ },
+ {
+  "row": "c009",
+  "code": "L02",
+  "severity": "high",
+  "message": "expected phone fails the profile rule (10 digits starting 97/98, or 01 + 7)",
+  "evidence": "phone=7781920334; message='Order id 7781920334 - I paid yesterday but my membership still shows inactive.'"
+ },
+ {
+  "row": "c016",
+  "code": "L06",
+  "severity": "check",
+  "message": "number 1000 in reference is not in cited files ['24-referral-corporate.md']",
+  "evidence": "not derivable from cited numbers"
+ },
+ {
+  "row": "c028",
+  "code": "L06",
+  "severity": "check",
+  "message": "number 9000 in reference is not in cited files ['05-mulya-suchi-ne.md', '04-membership-pricing.md']",
+  "evidence": "possible derivation 500+8500"
+ },
+ {
+  "row": "c030",
+  "code": "L01",
+  "severity": "high",
+  "message": "answerable=true but kb_doc_ids is empty",
+  "evidence": "reference: 'तपाईंको सदस्यता अझै ४२ दिन बाँकी छ।'"
+ },
+ {
+  "row": "c030",
+  "code": "L05",
+  "severity": "check",
+  "message": "tag 'account-specific' implies kb_answerable=False, row says True",
+  "evidence": ""
+ },
+ {
+  "row": "c041",
+  "code": "L06",
+  "severity": "check",
+  "message": "number 4500 in reference is not in cited files ['04-membership-pricing.md', '05-mulya-suchi-ne.md']",
+  "evidence": "possible derivation 1000+3500"
+ },
+ {
+  "row": "c041",
+  "code": "L12",
+  "severity": "high",
+  "message": "Plus priced at 4500, but the KB table has [5200, 14000, 25000, 44000]",
+  "evidence": "ly: Basic NPR 3,500, Plus NPR 4,500, Premium N"
+ },
+ {
+  "row": "c059",
+  "code": "L07",
+  "severity": "check",
+  "message": "reference says 'paanch' (5) but the cited files never state 5 as a count",
+  "evidence": "cited: ['03-opening-hours.md']"
+ }
+]

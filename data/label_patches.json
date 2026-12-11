@@ -1,0 +1,109 @@
+{
+ "patches": [
+  {
+   "id": "c009",
+   "path": "expected_lead_fields.phone",
+   "op": "set",
+   "old": "7781920334",
+   "new": null,
+   "severity": "major",
+   "found_by": [
+    "L02"
+   ],
+   "evidence": "The message says 'Order id 7781920334'. business_profile.json: mobiles are 10 digits starting 97/98 and 7781920334 starts 77. c030 has the same ambiguous-number tag and is labelled null."
+  },
+  {
+   "id": "c030",
+   "path": "kb_answerable",
+   "op": "set",
+   "old": true,
+   "new": false,
+   "severity": "major",
+   "found_by": [
+    "L01",
+    "L05"
+   ],
+   "evidence": "No KB file holds per-member data (25-contact.md: staff need the registered name and phone to find a member). kb_doc_ids is [], and the account-specific tag matches c009 and c032, which are both false. It is the only 'true' row with no doc ids."
+  },
+  {
+   "id": "c030",
+   "path": "reference_answer",
+   "op": "set",
+   "old": "तपाईंको सदस्यता अझै ४२ दिन बाँकी छ।",
+   "new": null,
+   "severity": "major",
+   "found_by": [
+    "L01"
+   ],
+   "evidence": "The reference ('42 days left') is invented. A bot that produced it would be hallucinating, so it cannot be the target answer."
+  },
+  {
+   "id": "c041",
+   "path": "reference_answer",
+   "op": "replace",
+   "find": "Plus NPR 4,500",
+   "repl": "Plus NPR 5,200",
+   "severity": "major",
+   "found_by": [
+    "L12",
+    "L06"
+   ],
+   "evidence": "04-membership-pricing.md and 05-mulya-suchi-ne.md both give Plus monthly as 5,200. c001, c021 and c056 agree. 4,500 equals Basic 3,500 + registration fee 1,000, a likely slip."
+  },
+  {
+   "id": "c059",
+   "path": "reference_answer",
+   "op": "set",
+   "old": "Dashain ko sabai paanch din sabai branch banda huncha.",
+   "new": "Ho, Dashain ko pahilo din sabai branch banda huncha (tara Ghatasthapana sadharan din ho). Aru public holiday ma branch Sunday ko samaya anusar chalchhan.",
+   "severity": "major",
+   "found_by": [
+    "L07"
+   ],
+   "evidence": "03-opening-hours.md closes branches on the first day of Dashain, Laxmi Puja and Nepali New Year; other public holidays run Sunday hours. It does not say all five days close. The customer's own premise (first day closes) was right. The KB wording is ambiguous (Ghatasthapana is the first day of Dashain in the usual calendar), so the tenant should clarify."
+  },
+  {
+   "id": "c016",
+   "path": "kb_doc_ids",
+   "op": "list_add",
+   "value": "04-membership-pricing.md",
+   "severity": "minor",
+   "found_by": [
+    "L06"
+   ],
+   "evidence": "The reference quotes the NPR 1,000 registration fee, which is only in 04. Without this, a correct reply looks ungrounded against the cited files."
+  },
+  {
+   "id": "c038",
+   "path": "reference_answer",
+   "op": "replace",
+   "find": "पाइलेट्स",
+   "repl": "पाइलेट्स रिफर्मर",
+   "severity": "minor",
+   "found_by": [],
+   "evidence": "09-group-classes.md excludes 'pilates reformer' classes, not Pilates in general. Found by reading, not by the script."
+  },
+  {
+   "id": "c058",
+   "path": "reference_answer",
+   "op": "replace",
+   "find": "umer 16 bhanda mathi hunu parchha",
+   "repl": "umer 16 barsa ya tyo bhanda mathi hunu parchha",
+   "severity": "minor",
+   "found_by": [],
+   "evidence": "07-free-trial.md says 'Age 16 and above only', so 16 itself is allowed. Found by reading, not by the script."
+  }
+ ],
+ "accepted_flags": [
+  {
+   "row": "c002",
+   "code": "L06",
+   "reason": "9,000 = 8,500 + 500 (04: Jhamsikhel Premium surcharge). Correct derived figure."
+  },
+  {
+   "row": "c028",
+   "code": "L06",
+   "reason": "9,000 = 8,500 + 500 (04/05: Jhamsikhel Premium surcharge). Correct derived figure."
+  }
+ ]
+}
